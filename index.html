@@ -1,1277 +1,189 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ELORA TECH LTD | RC 9487007 - Systems Engineering & Scalable Platforms</title>
-    <link rel="icon"
-        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="secstyles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
-    <meta name="description"
-        content="Elora Tech Ltd RC 9487007 - Engineering production-grade digital systems and education platforms for scale.">
-
-    <!-- OPEN GRAPH (Updated with specific text image for better sharing) -->
-    <meta property="og:title" content="Elora Tech Ltd - Engineering Scalable Digital Systems">
-    <meta property="og:description"
-        content="Tech consulting, software systems, and education platforms for Africa's next generation. RC 9487007.">
-    <meta property="og:image"
-        content="https://placehold.co/1200x630/0a0a1a/6c63ff?text=ELORA+TECH+LTD+%7C+Systems+%26+Platforms">
-    <meta property="og:url" content="https://yourdomain.com">
-    <meta property="og:type" content="website">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a1d3d">
+  <title>Elora Tech Ltd | Beyond Technology. Beyond Boundaries.</title>
+  <meta name="description" content="Elora Tech Ltd builds digital solutions, develops technological capabilities and creates opportunities for people, businesses and organisations.">
+  <link rel="icon" type="image/svg+xml" href="assets/brand/elora-tech-ltd-icon.svg">
+  <link rel="stylesheet" href="brand.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 </head>
-
 <body>
-    <!-- Preloader (Kept as is) -->
-    <div class="preloader">
-        <div class="loader">
-            <i class="fas fa-graduation-cap"></i>
-            <span>ELORA TECH</span>
-        </div>
-    </div>
-
-    <!-- Navigation (Kept as is) -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <div class="logo">
-                <div class="logo-icon">
-                    <i class="fas fa-rocket"></i>
-                </div>
-                <div>
-                    <h3>ELORA TECH LTD</h3>
-                    <span>RC: 9487007</span>
-                </div>
-            </div>
-            <ul class="nav-menu">
-                <li><a href="#home" class="nav-link">Home</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#services" class="nav-link">Services</a></li>
-                <li><a href="#ecosystem" class="nav-link">Ecosystem</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-            <div class="nav-actions">
-                <a href="#contact" class="btn btn-sm btn-outline">Get Quote</a>
-            </div>
-            <div class="hamburger">
-                <span></span><span></span><span></span>
-            </div>
-        </div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Elora Tech Ltd home">
+      <img src="assets/brand/elora-tech-ltd-logo.webp" alt="Elora Tech Ltd — Beyond Technology. Beyond Boundaries." width="240" height="120">
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#work">What we do</a>
+      <a href="#ecosystem">Ecosystem</a>
+      <a href="#contact">Contact</a>
     </nav>
+    <a class="button button-small" href="#contact">Start a conversation</a>
+  </header>
 
-    <!-- Hero Section (Refined Messaging) -->
-    <section id="home" class="hero">
-        <div class="hero-bg"></div>
-        <div class="hero-content">
-            <div class="hero-text" data-aos="fade-up">
-                <h1 class="hero-title">
-                    Engineering <span class="gradient-text">Production-Grade</span><br>
-                    Systems for Africa's <span class="gradient-text-2">Next Generation</span>
-                </h1>
-                <p class="hero-subtitle">
-                    IT Consulting • Platform Engineering • Scalable LMS • Digital Transformation
-                </p>
-                <div class="hero-stats">
-                    <div class="stat-item">
-                        <div class="stat-number" data-target="1000000">0</div>
-                        <span>Share Capital (₦)</span>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-number" data-target="14">0</div>
-                        <span>Apr 2026</span>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-number" data-target="100">0</div>
-                        <span>% Nigerian</span>
-                    </div>
-                </div>
-                <div class="hero-buttons">
-                    <a href="#systems-portfolio" class="btn btn-lg btn-primary">
-                        <i class="fas fa-code-branch"></i> View Systems
-                    </a>
-                    <a href="#contact" class="btn btn-lg btn-secondary">
-                        <i class="fas fa-arrow-right"></i> Start Your Project
-                    </a>
-                </div>
-            </div>
-            <div class="hero-visual" data-aos="fade-left" data-aos-delay="200">
-                <div class="floating-cards">
-                    <!-- Main Code Card -->
-                    <div class="card-float code-card">
-                        <i class="fas fa-code"></i>
-                        <span class="card-label">Dev</span>
-                    </div>
-
-                    <!-- Laptop/Systems Card -->
-                    <div class="card-float laptop-card">
-                        <i class="fas fa-laptop-code"></i>
-                        <span class="card-label">Systems</span>
-                    </div>
-
-                    <!-- Education/Graduation Card -->
-                    <div class="card-float grad-card">
-                        <i class="fas fa-graduation-cap"></i>
-                        <span class="card-label">Edu</span>
-                    </div>
-
-                    <!-- NEW: Cloud/Infrastructure Card -->
-                    <div class="card-float cloud-card">
-                        <i class="fas fa-cloud-upload-alt"></i>
-                        <span class="card-label">Cloud</span>
-                    </div>
-
-                    <!-- NEW: AI/Robot Card -->
-                    <div class="card-float ai-card">
-                        <i class="fas fa-robot"></i>
-                        <span class="card-label">AI</span>
-                    </div>
-
-                    <!-- NEW: Security/Shield Card -->
-                    <div class="card-float security-card">
-                        <i class="fas fa-shield-alt"></i>
-                        <span class="card-label">Security</span>
-                    </div>
-
-                    <!-- NEW: Database Card -->
-                    <div class="card-float data-card">
-                        <i class="fas fa-database"></i>
-                        <span class="card-label">Data</span>
-                    </div>
-                </div>
-
-                <!-- Floating particles/dots for depth -->
-                <div class="floating-particles">
-                    <span class="particle"></span>
-                    <span class="particle"></span>
-                    <span class="particle"></span>
-                    <span class="particle"></span>
-                    <span class="particle"></span>
-                    <span class="particle"></span>
-                </div>
-
-                <!-- Glowing orb in background -->
-                <div class="hero-orb"></div>
-            </div>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">Technology. Innovation. Possibility.</p>
+        <h1>Technology should<br><span>make more possible.</span></h1>
+        <p class="hero-lede">We build digital solutions, develop technological capabilities and create opportunities that help people, businesses and organisations move forward.</p>
+        <p class="hero-note">Built in Nigeria. Inspired by possibility. Designed for impact.</p>
+        <div class="actions">
+          <a class="button" href="#work">Explore what we do</a>
+          <a class="button button-outline-light" href="#contact">Let’s build together</a>
         </div>
-        <div class="scroll-indicator">
-            <i class="fas fa-chevron-down"></i>
-        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+        <i class="node node-one"></i><i class="node node-two"></i><i class="node node-three"></i><i class="node node-four"></i>
+        <div class="art-core"><img src="assets/brand/elora-tech-ltd-icon.svg" alt=""></div>
+      </div>
     </section>
 
-    <!-- About Section - Enhanced -->
-    <section id="about" class="about">
-        <div class="container">
-            <div class="section-header" data-aos="fade-up">
-                <span class="section-badge">Trust & Excellence</span>
-                <h2>Why Choose <span class="gradient-text">Elora Tech</span>?</h2>
-                <p>100% Nigerian-owned tech innovator with CAC certification — building systems that scale</p>
-            </div>
-
-            <div class="about-content">
-                <div class="about-main" data-aos="fade-right">
-                    <!-- Company Stats Cards -->
-                    <div class="company-stats-grid">
-                        <div class="stat-mini-card">
-                            <i class="fas fa-calendar-check"></i>
-                            <div>
-                                <span class="stat-value">2026</span>
-                                <span class="stat-label">Established</span>
-                            </div>
-                        </div>
-                        <div class="stat-mini-card">
-                            <i class="fas fa-users"></i>
-                            <div>
-                                <span class="stat-value">100%</span>
-                                <span class="stat-label">Nigerian Owned</span>
-                            </div>
-                        </div>
-                        <div class="stat-mini-card">
-                            <i class="fas fa-chart-line"></i>
-                            <div>
-                                <span class="stat-value">₦1M</span>
-                                <span class="stat-label">Share Capital</span>
-                            </div>
-                        </div>
-                        <div class="stat-mini-card">
-                            <i class="fas fa-shield"></i>
-                            <div>
-                                <span class="stat-value">CAC</span>
-                                <span class="stat-label">Registered</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Company Details Card -->
-                    <div class="company-card">
-                        <div class="card-header">
-                            <div class="header-icon">
-                                <i class="fas fa-building"></i>
-                            </div>
-                            <h3>Official Company Details</h3>
-                            <span class="verified-badge">
-                                <i class="fas fa-check-circle"></i> Verified
-                            </span>
-                        </div>
-
-                        <div class="details-grid">
-                            <div class="detail-item">
-                                <div class="detail-icon">
-                                    <i class="fas fa-certificate"></i>
-                                </div>
-                                <div class="detail-content">
-                                    <span class="detail-label">RC Number</span>
-                                    <span class="detail-value">9487007</span>
-                                </div>
-                            </div>
-
-                            <div class="detail-item">
-                                <div class="detail-icon">
-                                    <i class="fas fa-receipt"></i>
-                                </div>
-                                <div class="detail-content">
-                                    <span class="detail-label">Tax ID (TIN)</span>
-                                    <span class="detail-value">2621067921420</span>
-                                </div>
-                            </div>
-
-                            <div class="detail-item">
-                                <div class="detail-icon">
-                                    <i class="fas fa-calendar-plus"></i>
-                                </div>
-                                <div class="detail-content">
-                                    <span class="detail-label">Incorporated</span>
-                                    <span class="detail-value">April 14, 2026</span>
-                                </div>
-                            </div>
-
-                            <div class="detail-item">
-                                <div class="detail-icon">
-                                    <i class="fas fa-coins"></i>
-                                </div>
-                                <div class="detail-content">
-                                    <span class="detail-label">Share Capital</span>
-                                    <span class="detail-value">₦1,000,000</span>
-                                </div>
-                            </div>
-
-                            <div class="detail-item">
-                                <div class="detail-icon">
-                                    <i class="fas fa-user-tie"></i>
-                                </div>
-                                <div class="detail-content">
-                                    <span class="detail-label">Director</span>
-                                    <span class="detail-value">Ofuokwu Florence Onyelukachukwu</span>
-                                </div>
-                            </div>
-
-                           
-                        </div>
-
-                        <div class="card-footer">
-                            <a href="#" class="verify-link">
-                                <i class="fas fa-external-link-alt"></i> Verify on CAC Portal
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Trust Indicators -->
-                    <div class="trust-indicators">
-                        <div class="trust-item">
-                            <i class="fas fa-clock"></i>
-                            <span>40% Faster Delivery</span>
-                        </div>
-                        <div class="trust-item">
-                            <i class="fas fa-headset"></i>
-                            <span>24/7 Support</span>
-                        </div>
-                        <div class="trust-item">
-                            <i class="fas fa-file-contract"></i>
-                            <span>NDA Available</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="about-features" data-aos="fade-left">
-                    <!-- <div class="features-header">
-                        <h3>What Sets Us Apart</h3>
-                        <p>Engineering excellence meets local expertise</p>
-                    </div> -->
-
-                    <div class="feature-item">
-                        <div class="feature-icon">
-                            <i class="fas fa-shield-alt"></i>
-                            <span class="icon-glow"></span>
-                        </div>
-                        <div class="feature-content">
-                            <div class="feature-header">
-                                <h4>CAC Compliant & Verified</h4>
-                                <span class="feature-badge">Legal</span>
-                            </div>
-                            <p>Fully registered private company limited by shares with complete regulatory compliance
-                                for enterprise contracts.</p>
-                            <ul class="feature-list">
-                                <li><i class="fas fa-check-circle"></i> RC 9487007 verified</li>
-                                <li><i class="fas fa-check-circle"></i> Tax compliant (TIN active)</li>
-                                <li><i class="fas fa-check-circle"></i> Annual returns filed</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="feature-item">
-                        <div class="feature-icon">
-                            <i class="fas fa-bolt"></i>
-                            <span class="icon-glow"></span>
-                        </div>
-                        <div class="feature-content">
-                            <div class="feature-header">
-                                <h4>Enterprise-Grade Architecture</h4>
-                                <span class="feature-badge">Scale</span>
-                            </div>
-                            <p>Systems engineered to handle 10,000+ concurrent users with 99.9% uptime SLA.</p>
-                            <ul class="feature-list">
-                                <li><i class="fas fa-check-circle"></i> Microservices architecture</li>
-                                <li><i class="fas fa-check-circle"></i> Auto-scaling infrastructure</li>
-                                <li><i class="fas fa-check-circle"></i> Multi-region failover</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="feature-item">
-                        <div class="feature-icon">
-                            <i class="fas fa-users"></i>
-                            <span class="icon-glow"></span>
-                        </div>
-                        <div class="feature-content">
-                            <div class="feature-header">
-                                <h4>Local Expertise, Global Standards</h4>
-                                <span class="feature-badge">Team</span>
-                            </div>
-                            <p>100% Nigerian engineering team with deep understanding of local infrastructure and
-                                business landscape.</p>
-                            <ul class="feature-list">
-                                <li><i class="fas fa-check-circle"></i> On-ground support in Nigeria</li>
-                                <li><i class="fas fa-check-circle"></i> Local payment integrations</li>
-                                <li><i class="fas fa-check-circle"></i> NDPR compliance expertise</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    
-                </div>
-            </div>
+    <section class="philosophy section" id="about">
+      <div class="section-label">The belief behind our work</div>
+      <div class="philosophy-layout">
+        <h2>The future shouldn’t be something we simply wait for. <span>It should be something we build.</span></h2>
+        <div class="prose">
+          <p>Technology can change how people live, learn, work and do business. It can help an entrepreneur build beyond geographical limitations, give an organisation better ways to operate and open doors to new opportunities.</p>
+          <p>Possibility alone isn’t enough. It takes knowledge, thoughtful engineering, the right people and a willingness to solve real problems.</p>
+          <p>When technology is practical, accessible and purposeful, it creates opportunities that extend far beyond the technology itself.</p>
         </div>
-
-        <!-- Background Elements -->
-        <div class="about-bg-pattern"></div>
-        <div class="about-glow about-glow-1"></div>
-        <div class="about-glow about-glow-2"></div>
+      </div>
     </section>
 
-    <!-- Leadership Section (Sharpened) -->
-    <section class="founder">
-        <div class="container">
-            <div class="founder-avatar">
-                <i class="fas fa-user-astronaut"></i>
-            </div>
-
-            <div class="founder-content" data-aos="fade-up">
-                <h3>Leadership & Engineering</h3>
-                <p>
-                    Founded and led by a software engineer focused on architecting scalable platforms and digital
-                    systems for African markets.
-                    We combine technical rigor with local market intelligence to build infrastructure that scales.
-                </p>
-            </div>
-
-            <div class="founder-stats">
-                <div class="founder-stat">
-                    <span class="number">15+</span>
-                    <span class="label">Years Experience</span>
-                </div>
-                <div class="founder-stat">
-                    <span class="number">50+</span>
-                    <span class="label">Systems Built</span>
-                </div>
-                <div class="founder-stat">
-                    <span class="number">100%</span>
-                    <span class="label">Nigerian Owned</span>
-                </div>
-            </div>
-        </div>
+    <section class="work section" id="work">
+      <div class="section-intro">
+        <div class="section-label">What we do</div>
+        <h2>We bring ideas, people and technology together.</h2>
+        <p>Three connected areas of work, guided by a shared commitment to useful solutions and meaningful progress.</p>
+      </div>
+      <div class="work-grid">
+        <article class="work-card work-digital">
+          <div class="visual visual-digital" aria-hidden="true"><span class="visual-window"></span><span class="visual-line"></span><span class="visual-dot"></span></div>
+          <p class="card-index">01 / BUILD</p>
+          <h3>Technology &amp; Digital Solutions</h3>
+          <p>We help businesses, organisations and entrepreneurs turn challenges and ideas into functional digital products and better systems.</p>
+          <p class="outcome"><strong>The possibility</strong> Better operations, stronger digital experiences and room to grow.</p>
+          <a class="text-link" href="#contact">Discuss a project <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="work-card work-education">
+          <div class="visual visual-education" aria-hidden="true"><span class="book-shape"></span><span class="spark spark-one"></span><span class="spark spark-two"></span></div>
+          <p class="card-index">02 / DEVELOP</p>
+          <h3>Education &amp; Technological Development</h3>
+          <p>Through Elora Tech Institute, we create practical learning experiences that help people build confidence and capability with technology.</p>
+          <p class="outcome"><strong>The possibility</strong> More people equipped to participate in shaping the digital future.</p>
+          <a class="text-link" href="https://www.eloratechinstitute.com/">Explore Elora Tech Institute <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="work-card work-ecosystems">
+          <div class="visual visual-ecosystems" aria-hidden="true"><span class="link-node node-a"></span><span class="link-node node-b"></span><span class="link-node node-c"></span><span class="link-line"></span></div>
+          <p class="card-index">03 / CONNECT</p>
+          <h3>Innovation &amp; Digital Ecosystems</h3>
+          <p>We explore emerging technology, develop digital products and build partnerships that expand what technology can achieve.</p>
+          <p class="outcome"><strong>The possibility</strong> Useful new ideas, stronger collaborations and shared value.</p>
+          <a class="text-link" href="#ecosystem">Explore our ecosystem <span aria-hidden="true">↓</span></a>
+        </article>
+      </div>
     </section>
 
-    <!-- CREDIBILITY SECTION (Refined) -->
-    <section class="credibility">
-        <div class="container">
-            <div class="credibility-grid">
-                <div class="cred-item" data-aos="fade-up">
-                    <div class="cred-icon">
-                        <i class="fas fa-flag"></i>
-                    </div>
-                    <h4>🇳🇬 Nigerian Owned & Operated</h4>
-                    <p>100% local ownership and technical expertise</p>
-                </div>
-                <div class="cred-item" data-aos="fade-up" data-aos-delay="100">
-                    <div class="cred-icon">
-                        <i class="fas fa-certificate"></i>
-                    </div>
-                    <h4>🏢 Registered Limited Company</h4>
-                    <p>CAC RC 9487007 | Fully compliant entity</p>
-                </div>
-                <div class="cred-item" data-aos="fade-up" data-aos-delay="200">
-                    <div class="cred-icon">
-                        <i class="fas fa-diagram-project"></i>
-                    </div>
-                    <h4>💻 Production Systems Focus</h4>
-                    <p>Building infrastructure, not just websites</p>
-                </div>
-                <div class="cred-item" data-aos="fade-up" data-aos-delay="300">
-                    <div class="cred-icon">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <h4>📈 Scalable Digital Infrastructure</h4>
-                    <p>Enterprise-grade architecture patterns</p>
-                </div>
-            </div>
-        </div>
+    <section class="approach section">
+      <div class="approach-heading">
+        <div class="section-label">How we approach technology</div>
+        <h2>We start with people, <span>not just technology.</span></h2>
+        <p>A solution matters when it addresses a real need and creates value for the people using it.</p>
+      </div>
+      <div class="steps">
+        <article><span>01</span><h3>Understand</h3><p>Learn about the people, challenges and goals behind the work.</p></article>
+        <article><span>02</span><h3>Imagine</h3><p>Explore practical ways technology can address the problem.</p></article>
+        <article><span>03</span><h3>Engineer</h3><p>Design and develop with usability and future growth in mind.</p></article>
+        <article><span>04</span><h3>Deliver</h3><p>Work towards a useful solution aligned with its purpose.</p></article>
+        <article><span>05</span><h3>Evolve</h3><p>Leave room for the solution to improve, adapt and grow.</p></article>
+      </div>
     </section>
 
-    <!-- Services Section (Kept as is) -->
-    <section id="services" class="services">
-        <div class="container">
-            <div class="section-header" data-aos="fade-up">
-                <h2>Comprehensive <span class="gradient-text">Tech Solutions</span></h2>
-                <p>From your CAC Memorandum - All registered business objects</p>
-            </div>
-
-            <div class="services-tabs">
-                <div class="tabs-header">
-                    <button class="tab-btn active" data-tab="it">
-                        <i class="fas fa-microchip"></i> IT Consulting
-                    </button>
-                    <button class="tab-btn" data-tab="edu">
-                        <i class="fas fa-graduation-cap"></i> Education
-                    </button>
-                    <button class="tab-btn" data-tab="digital">
-                        <i class="fas fa-globe"></i> Digital
-                    </button>
-                </div>
-
-                <div class="tabs-content">
-                    <!-- IT CONSULTING TAB -->
-                    <div class="tab-content active" id="it">
-                        <div class="services-grid">
-                            <div class="service-card" data-aos="zoom-in" data-aos-delay="0">
-                                <div class="service-icon">
-                                    <i class="fas fa-laptop-code"></i>
-                                </div>
-                                <h3>Software Development</h3>
-                                <p>Custom web/mobile apps, automation systems, enterprise solutions</p>
-                                <ul class="service-features">
-                                    <li><i class="fas fa-check"></i> Full-stack development</li>
-                                    <li><i class="fas fa-check"></i> API integration</li>
-                                    <li><i class="fas fa-check"></i> Cloud deployment</li>
-                                </ul>
-                            </div>
-
-                            <div class="service-card" data-aos="zoom-in" data-aos-delay="100">
-                                <div class="service-icon">
-                                    <i class="fas fa-cloud-upload-alt"></i>
-                                </div>
-                                <h3>Cloud Infrastructure</h3>
-                                <p>Scalable cloud architecture, DevOps, and server management</p>
-                                <ul class="service-features">
-                                    <li><i class="fas fa-check"></i> AWS / Azure / GCP</li>
-                                    <li><i class="fas fa-check"></i> CI/CD pipelines</li>
-                                    <li><i class="fas fa-check"></i> Serverless architecture</li>
-                                </ul>
-                            </div>
-
-                            <div class="service-card" data-aos="zoom-in" data-aos-delay="200">
-                                <div class="service-icon">
-                                    <i class="fas fa-shield-alt"></i>
-                                </div>
-                                <h3>Cybersecurity</h3>
-                                <p>Security audits, penetration testing, and compliance solutions</p>
-                                <ul class="service-features">
-                                    <li><i class="fas fa-check"></i> Vulnerability assessment</li>
-                                    <li><i class="fas fa-check"></i> Security protocols</li>
-                                    <li><i class="fas fa-check"></i> Compliance (GDPR, NDPR)</li>
-                                </ul>
-                            </div>
-
-                            <div class="service-card" data-aos="zoom-in" data-aos-delay="300">
-                                <div class="service-icon">
-                                    <i class="fas fa-database"></i>
-                                </div>
-                                <h3>Data & Analytics</h3>
-                                <p>Business intelligence, data warehousing, and analytics platforms</p>
-                                <ul class="service-features">
-                                    <li><i class="fas fa-check"></i> Data visualization</li>
-                                    <li><i class="fas fa-check"></i> ETL pipelines</li>
-                                    <li><i class="fas fa-check"></i> Predictive analytics</li>
-                                </ul>
-                            </div>
-
-                            <div class="service-card" data-aos="zoom-in" data-aos-delay="400">
-                                <div class="service-icon">
-                                    <i class="fas fa-robot"></i>
-                                </div>
-                                <h3>AI & Automation</h3>
-                                <p>Intelligent automation, machine learning, and AI integration</p>
-                                <ul class="service-features">
-                                    <li><i class="fas fa-check"></i> Process automation</li>
-                                    <li><i class="fas fa-check"></i> ML model deployment</li>
-                                    <li><i class="fas fa-check"></i> Chatbot development</li>
-                                </ul>
-                            </div>
-
-                            <div class="service-card" data-aos="zoom-in" data-aos-delay="500">
-                                <div class="service-icon">
-                                    <i class="fas fa-mobile-alt"></i>
-                                </div>
-                                <h3>Mobile Development</h3>
-                                <p>Native and cross-platform mobile applications for iOS and Android</p>
-                                <ul class="service-features">
-                                    <li><i class="fas fa-check"></i> React Native / Flutter</li>
-                                    <li><i class="fas fa-check"></i> App store deployment</li>
-                                    <li><i class="fas fa-check"></i> Mobile-first design</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- EDUCATION TAB -->
-                    <div class="tab-content" id="edu">
-                        <div class="services-grid">
-                            <div class="service-card" data-aos="zoom-in" data-aos-delay="0">
-                                <div class="service-icon">
-                                    <i class="fas fa-chalkboard-teacher"></i>
-                                </div>
-                                <h3>Learning Management Systems</h3>
-                                <p>Custom LMS platforms with course management, assessments, and certifications</p>
-                                <ul class="service-features">
-                                    <li><i class="fas fa-check"></i> Course creation tools</li>
-                                    <li><i class="fas fa-check"></i> Student progress tracking</li>
-                                    <li><i class="fas fa-check"></i> Automated certification</li>
-                                </ul>
-                            </div>
-
-                            <div class="service-card" data-aos="zoom-in" data-aos-delay="100">
-                                <div class="service-icon">
-                                    <i class="fas fa-user-graduate"></i>
-                                </div>
-                                <h3>EdTech Platforms</h3>
-                                <p>Complete educational technology ecosystems for institutions and training providers
-                                </p>
-                                <ul class="service-features">
-                                    <li><i class="fas fa-check"></i> Virtual classrooms</li>
-                                    <li><i class="fas fa-check"></i> Interactive content</li>
-                                    <li><i class="fas fa-check"></i> Parent/teacher portals</li>
-                                </ul>
-                            </div>
-
-                            <div class="service-card" data-aos="zoom-in" data-aos-delay="200">
-                                <div class="service-icon">
-                                    <i class="fas fa-video"></i>
-                                </div>
-                                <h3>E-Learning Content</h3>
-                                <p>Curriculum development, video production, and interactive learning materials</p>
-                                <ul class="service-features">
-                                    <li><i class="fas fa-check"></i> Course curriculum design</li>
-                                    <li><i class="fas fa-check"></i> Video content creation</li>
-                                    <li><i class="fas fa-check"></i> Assessment development</li>
-                                </ul>
-                            </div>
-
-                            <div class="service-card" data-aos="zoom-in" data-aos-delay="300">
-                                <div class="service-icon">
-                                    <i class="fas fa-certificate"></i>
-                                </div>
-                                <h3>Certification Systems</h3>
-                                <p>Automated certification issuance, verification, and blockchain credentials</p>
-                                <ul class="service-features">
-                                    <li><i class="fas fa-check"></i> Digital certificates</li>
-                                    <li><i class="fas fa-check"></i> Verification portals</li>
-                                    <li><i class="fas fa-check"></i> Blockchain credentials</li>
-                                </ul>
-                            </div>
-
-                            <div class="service-card" data-aos="zoom-in" data-aos-delay="400">
-                                <div class="service-icon">
-                                    <i class="fas fa-chart-bar"></i>
-                                </div>
-                                <h3>Educational Analytics</h3>
-                                <p>Learning analytics, performance tracking, and institutional reporting</p>
-                                <ul class="service-features">
-                                    <li><i class="fas fa-check"></i> Student performance dashboards</li>
-                                    <li><i class="fas fa-check"></i> Engagement metrics</li>
-                                    <li><i class="fas fa-check"></i> Accreditation reporting</li>
-                                </ul>
-                            </div>
-
-                            <div class="service-card" data-aos="zoom-in" data-aos-delay="500">
-                                <div class="service-icon">
-                                    <i class="fas fa-users-class"></i>
-                                </div>
-                                <h3>Corporate Training</h3>
-                                <p>Employee onboarding, compliance training, and skills development platforms</p>
-                                <ul class="service-features">
-                                    <li><i class="fas fa-check"></i> Employee onboarding</li>
-                                    <li><i class="fas fa-check"></i> Skills assessment</li>
-                                    <li><i class="fas fa-check"></i> Compliance tracking</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- DIGITAL TAB -->
-                    <div class="tab-content" id="digital">
-                        <div class="services-grid">
-                            <div class="service-card" data-aos="zoom-in" data-aos-delay="0">
-                                <div class="service-icon">
-                                    <i class="fas fa-globe"></i>
-                                </div>
-                                <h3>Digital Transformation</h3>
-                                <p>End-to-end digital strategy, process optimization, and technology adoption</p>
-                                <ul class="service-features">
-                                    <li><i class="fas fa-check"></i> Digital strategy consulting</li>
-                                    <li><i class="fas fa-check"></i> Legacy system modernization</li>
-                                    <li><i class="fas fa-check"></i> Change management</li>
-                                </ul>
-                            </div>
-
-                            <div class="service-card" data-aos="zoom-in" data-aos-delay="100">
-                                <div class="service-icon">
-                                    <i class="fas fa-paint-brush"></i>
-                                </div>
-                                <h3>UI/UX Design</h3>
-                                <p>User-centered design, wireframing, prototyping, and usability testing</p>
-                                <ul class="service-features">
-                                    <li><i class="fas fa-check"></i> User research</li>
-                                    <li><i class="fas fa-check"></i> Interactive prototypes</li>
-                                    <li><i class="fas fa-check"></i> Design systems</li>
-                                </ul>
-                            </div>
-
-                            <div class="service-card" data-aos="zoom-in" data-aos-delay="200">
-                                <div class="service-icon">
-                                    <i class="fas fa-bullhorn"></i>
-                                </div>
-                                <h3>Digital Marketing</h3>
-                                <p>SEO, content marketing, social media strategy, and analytics</p>
-                                <ul class="service-features">
-                                    <li><i class="fas fa-check"></i> SEO optimization</li>
-                                    <li><i class="fas fa-check"></i> Content strategy</li>
-                                    <li><i class="fas fa-check"></i> Performance marketing</li>
-                                </ul>
-                            </div>
-
-                            <div class="service-card" data-aos="zoom-in" data-aos-delay="300">
-                                <div class="service-icon">
-                                    <i class="fas fa-store"></i>
-                                </div>
-                                <h3>E-Commerce Solutions</h3>
-                                <p>Online stores, payment integration, inventory management systems</p>
-                                <ul class="service-features">
-                                    <li><i class="fas fa-check"></i> Multi-vendor platforms</li>
-                                    <li><i class="fas fa-check"></i> Payment gateway integration</li>
-                                    <li><i class="fas fa-check"></i> Inventory management</li>
-                                </ul>
-                            </div>
-
-                            <div class="service-card" data-aos="zoom-in" data-aos-delay="400">
-                                <div class="service-icon">
-                                    <i class="fas fa-cogs"></i>
-                                </div>
-                                <h3>Business Automation</h3>
-                                <p>Workflow automation, CRM integration, and business process management</p>
-                                <ul class="service-features">
-                                    <li><i class="fas fa-check"></i> Workflow automation</li>
-                                    <li><i class="fas fa-check"></i> CRM customization</li>
-                                    <li><i class="fas fa-check"></i> ERP integration</li>
-                                </ul>
-                            </div>
-
-                            <div class="service-card" data-aos="zoom-in" data-aos-delay="500">
-                                <div class="service-icon">
-                                    <i class="fas fa-headset"></i>
-                                </div>
-                                <h3>IT Support & Maintenance</h3>
-                                <p>24/7 technical support, system monitoring, and ongoing maintenance</p>
-                                <ul class="service-features">
-                                    <li><i class="fas fa-check"></i> 24/7 monitoring</li>
-                                    <li><i class="fas fa-check"></i> Incident response</li>
-                                    <li><i class="fas fa-check"></i> Performance optimization</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section class="ecosystem section" id="ecosystem">
+      <div class="section-intro">
+        <div class="section-label">Our ecosystem</div>
+        <h2>Different capabilities.<br><span>One shared vision.</span></h2>
+        <p>Elora Tech Ltd brings together complementary initiatives in education, technology and collaboration.</p>
+      </div>
+      <div class="ecosystem-grid">
+        <article class="ecosystem-card eti-card">
+          <div class="eti-mark">ETI</div>
+          <p class="card-index">EDUCATION</p>
+          <h3>Elora Tech Institute</h3>
+          <p>Practical technology education, structured programmes and student development that help people turn interest into meaningful capabilities.</p>
+          <a class="text-link" href="https://www.eloratechinstitute.com/">Visit ETI <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="ecosystem-card">
+          <div class="mini-art mini-systems" aria-hidden="true"><span></span><span></span><span></span></div>
+          <p class="card-index">TECHNOLOGY</p>
+          <h3>Technology &amp; Digital Solutions</h3>
+          <p>Digital products and improved systems shaped around real needs. The agency name is still being developed.</p>
+          <a class="text-link" href="#contact">Discuss a project <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="ecosystem-card">
+          <div class="mini-art mini-partners" aria-hidden="true"><span></span><span></span><span></span></div>
+          <p class="card-index">COLLABORATION</p>
+          <h3>Strategic Partnerships</h3>
+          <p>Relationships with businesses, institutions and technology providers whose goals align with opportunities we are building.</p>
+          <a class="text-link" href="#contact">Explore a partnership <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
     </section>
 
-    <!-- How We Work Section (Kept as is) -->
-    <section class="process">
-        <div class="container">
-            <div class="section-header" data-aos="fade-up">
-                <h2>How We <span class="gradient-text">Work</span></h2>
-                <p>From idea to scalable system</p>
-            </div>
-            <div class="process-grid">
-                <div data-aos="fade-up">
-                    <h4>01. Discovery</h4>
-                    <p>We analyze your business, goals, and technical requirements.</p>
-                </div>
-                <div data-aos="fade-up" data-aos-delay="100">
-                    <h4>02. System Design</h4>
-                    <p>We architect a scalable solution tailored to your needs.</p>
-                </div>
-                <div data-aos="fade-up" data-aos-delay="200">
-                    <h4>03. Development</h4>
-                    <p>We build, test, and refine your product using modern technologies.</p>
-                </div>
-                <div data-aos="fade-up" data-aos-delay="300">
-                    <h4>04. Deployment & Growth</h4>
-                    <p>We launch and support your system as it scales.</p>
-                </div>
-            </div>
-        </div>
+    <section class="featured-work section" id="our-work">
+      <div class="feature-copy">
+        <div class="section-label">Our work</div>
+        <h2>Ideas are important.<br><span>What we build with them matters.</span></h2>
+        <p>Elora Tech Institute is an education initiative supported by a growing digital learning ecosystem. Its platform brings together student experiences and administrative capabilities to support programme delivery.</p>
+        <a class="button" href="https://cohort.eloratechinstitute.com/">Explore the ETI platform</a>
+      </div>
+      <div class="platform-visual" aria-label="Illustration of a learning platform interface">
+        <div class="platform-top"><span></span><span></span><span></span><b>ETI LEARNING</b></div>
+        <div class="platform-body"><div class="platform-sidebar"><i></i><i></i><i></i><i></i></div><div class="platform-main"><p>YOUR LEARNING JOURNEY</p><strong>Build your next skill.</strong><div class="platform-progress"><span></span></div><div class="platform-tiles"><i></i><i></i><i></i></div></div></div>
+      </div>
     </section>
 
-    <!-- Systems Section (Refined Messaging) -->
-    <section class="systems">
-        <div class="container">
-            <div class="section-header">
-                <h2>Systems We <span class="gradient-text">Engineer</span></h2>
-                <p>We don't just build websites — we build production-grade infrastructure designed to scale beyond
-                    10,000+ users</p>
-            </div>
-            <div class="systems-grid">
-                <div class="system-card">
-                    <h3>Learning Platforms</h3>
-                    <p>Course systems, dashboards, certifications, admin panels</p>
-                </div>
-                <div class="system-card">
-                    <h3>Business Automation</h3>
-                    <p>Internal tools, workflow automation, data systems</p>
-                </div>
-                <div class="system-card">
-                    <h3>Community Platforms</h3>
-                    <p>User-generated content, profiles, engagement systems</p>
-                </div>
-                <div class="system-card">
-                    <h3>AI-Enhanced Products</h3>
-                    <p>Smart recommendations, automation, intelligent UX</p>
-                </div>
-            </div>
-        </div>
+    <section class="company section" id="company">
+      <div class="company-copy">
+        <div class="section-label">About Elora Tech Ltd</div>
+        <h2>Nigerian-founded.<br><span>Globally minded.</span></h2>
+        <p>Elora Tech Ltd is a Nigerian-owned and operated company, incorporated in Nigeria on 14 April 2026. We develop digital solutions, advance technological education and build meaningful opportunities through engineering, innovation and collaboration.</p>
+        <p>Our ambition is to build solutions relevant to our environment while remaining open to collaboration and opportunities across borders.</p>
+        <p class="founder-line"><strong>Founded and led by Florence “Elora” Ofuokwu.</strong></p>
+        <div class="mission-note"><span>Our mission</span><p>To develop practical digital solutions, advance technological education and build meaningful opportunities through engineering, innovation and collaboration.</p></div>
+      </div>
+      <dl class="company-facts">
+        <div><dt>Legal name</dt><dd>Elora Tech Ltd</dd></div>
+        <div><dt>Registration number</dt><dd>RC 9487007</dd></div>
+        <div><dt>Company type</dt><dd>Private Company Limited by Shares</dd></div>
+        <div><dt>Incorporated</dt><dd>14 April 2026</dd></div>
+        <div><dt>Country</dt><dd>Nigeria</dd></div>
+        <div><dt>Share capital</dt><dd>₦1,000,000</dd></div>
+      </dl>
     </section>
 
-    <!-- NEW: SYSTEMS IN PRODUCTION (Replaces weak "Clients" section with Proof of Work) -->
-    <section id="systems-portfolio" class="clients">
-        <div class="container">
-            <div class="section-header">
-                <h3 data-aos="fade-up">Systems in <span class="gradient-text">Production</span></h3>
-                <p data-aos="fade-up" data-aos-delay="100">Real projects engineered for scale and reliability</p>
-            </div>
-            <div class="portfolio-grid" data-aos="fade-up" data-aos-delay="200">
-                <div class="portfolio-item">
-                    <div class="portfolio-icon"><i class="fas fa-graduation-cap"></i></div>
-                    <h4>Elora Tech Institute (ETI)</h4>
-                    <p>Flagship LMS with multi-tenancy, certification engine, and student analytics.</p>
-                    <span class="tag">Active Development</span>
-                </div>
-                <div class="portfolio-item">
-                    <div class="portfolio-icon"><i class="fas fa-chart-pie"></i></div>
-                    <h4>Business Analytics Suite</h4>
-                    <p>Internal dashboard system for tracking KPIs and automating reports for SMBs.</p>
-                    <span class="tag">Beta</span>
-                </div>
-                <div class="portfolio-item">
-                    <div class="portfolio-icon"><i class="fas fa-users-cog"></i></div>
-                    <h4>Community Engagement Hub</h4>
-                    <p>User-generated content platform with moderation tools and profile management.</p>
-                    <span class="tag">Design Phase</span>
-                </div>
-                <div class="portfolio-item">
-                    <div class="portfolio-icon"><i class="fas fa-robot"></i></div>
-                    <h4>AI Content Assistant</h4>
-                    <p>Smart recommendation and automation workflow for educational content creators.</p>
-                    <span class="tag">Research</span>
-                </div>
-            </div>
-        </div>
+    <section class="closing" id="contact">
+      <p class="section-label">Let’s build something meaningful</p>
+      <h2>The next possibility starts with a conversation.</h2>
+      <p>Have an idea, a challenge or an opportunity worth exploring? You don’t need every technical detail figured out. Sometimes, all you need is the right conversation to discover what’s possible.</p>
+      <div class="actions"><a class="button" href="mailto:eloratechinstitute@gmail.com?subject=Elora%20Tech%20Ltd%20enquiry">Start a conversation</a><a class="button button-outline-light" href="mailto:eloratechinstitute@gmail.com?subject=Partnership%20opportunity">Explore partnerships</a></div>
     </section>
+  </main>
 
-    <!-- ECOSYSTEM Section (Kept as is) -->
-    <section id="ecosystem" class="ecosystem">
-        <div class="container">
-            <div class="section-header" data-aos="fade-up">
-                <h2>Our <span class="gradient-text">Ecosystem</span></h2>
-                <p>Core platforms and products developed under Elora Tech Ltd</p>
-            </div>
-            <!-- <div class="status-badge live" data-aos="fade-down">
-                🚀 Platform in Active Development
-            </div> -->
-            <div class="ecosystem-grid">
-                <div class="ecosystem-item featured" data-aos="zoom-in">
-                    <div class="ecosystem-content">
-                        <div class="ecosystem-badge">🏆 FLAGSHIP PRODUCT</div>
-                        <h3>Elora Tech Institute (ETI)</h3>
-                        <p>
-                            Our flagship education platform designed to train and certify the next generation of tech
-                            professionals.
-                            Built as a scalable learning ecosystem with dashboards, certifications, and admin systems.
-                        </p>
-                        <div class="ecosystem-tags">
-                            <span class="tag-primary">Education Platform</span>
-                            <span class="tag-secondary">LMS</span>
-                            <span class="tag-accent">Active Development</span>
-                        </div>
-                        <div class="ecosystem-actions">
-                            <a href="https://elorapeter.github.io/Elora-Tech-Institute/frontend/index.html" class="btn btn-primary">Enter ETI Platform</a>
-                            <a href="#" class="btn btn-secondary btn-lg">View Features</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="ecosystem-item" data-aos="fade-up" data-aos-delay="100">
-                    <div class="ecosystem-content">
-                        <h3>Elora Digital Systems</h3>
-                        <p>Custom-built business systems including automation tools, internal dashboards, and enterprise
-                            solutions for scale.</p>
-                        <div class="ecosystem-tags">
-                            <span class="tag-primary">B2B Solutions</span>
-                            <span class="tag-secondary">Automation</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="ecosystem-item" data-aos="fade-up" data-aos-delay="200">
-                    <div class="ecosystem-content">
-                        <h3>Elora Community Platforms</h3>
-                        <p>Interactive platforms focused on community engagement, user-generated content, and
-                            collaboration tools.</p>
-                        <div class="ecosystem-tags">
-                            <span class="tag-primary">Social Systems</span>
-                            <span class="tag-secondary">Community</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="ecosystem-item" data-aos="fade-up" data-aos-delay="300">
-                    <div class="ecosystem-content">
-                        <h3>AI-Powered Solutions</h3>
-                        <p>Smart systems integrating automation, recommendations, intelligent workflows, and predictive
-                            analytics.</p>
-                        <div class="ecosystem-tags">
-                            <span class="tag-primary">AI/ML</span>
-                            <span class="tag-secondary">Automation</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CASE STUDY (Kept as is) -->
-    <section class="case-study">
-        <div class="container">
-            <div class="section-header">
-                <h2 data-aos="fade-up">Case Study: <span class="gradient-text">Elora Tech Institute</span></h2>
-                <p data-aos="fade-up" data-aos-delay="100">From problem to scalable solution</p>
-            </div>
-            <div class="case-grid" data-aos="fade-up" data-aos-delay="200">
-                <div class="case-item">
-                    <div class="case-icon problem">
-                        <i class="fas fa-exclamation-triangle"></i>
-                    </div>
-                    <h4>Problem</h4>
-                    <p>Lack of structured, practical tech education tailored for African students and professionals.</p>
-                </div>
-                <div class="case-item">
-                    <div class="case-icon solution">
-                        <i class="fas fa-lightbulb"></i>
-                    </div>
-                    <h4>Solution</h4>
-                    <p>Built scalable LMS with certification system, instructor dashboards, student progress tracking,
-                        and admin controls.</p>
-                </div>
-                <div class="case-item">
-                    <div class="case-icon outcome">
-                        <i class="fas fa-trophy"></i>
-                    </div>
-                    <h4>Outcome</h4>
-                    <p>Platform ready to onboard thousands of students across multiple tech disciplines with automated
-                        certification.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- VISION Section (Kept as is) -->
-    <section class="vision">
-        <div class="container">
-            <div class="section-header" data-aos="fade-up">
-                <h2>Our <span class="gradient-text">Vision</span></h2>
-                <p>Building Africa's most impactful tech ecosystem</p>
-            </div>
-            <div class="vision-content" data-aos="fade-up" data-aos-delay="200">
-                <div class="vision-text">
-                    <p>
-                        <strong>Elora Tech Ltd is not just a technology company</strong> — it is a long-term ecosystem
-                        designed to
-                        transform how individuals learn, build, and scale in the digital world.
-                    </p>
-                    <p>
-                        Our goal is to establish a <strong>multi-layered system</strong> that spans education, software
-                        development,
-                        digital infrastructure, and global innovation hubs.
-                    </p>
-                    <p>
-                        Starting with <strong>Elora Tech Institute (ETI)</strong>, we are building the foundation for a
-                        future where
-                        African talent leads in global technology.
-                    </p>
-                </div>
-                <div class="vision-stats">
-                    <div class="stat-vision">
-                        <div class="stat-number" data-target="2028">2020</div>
-                        <span>Full Ecosystem Launch</span>
-                    </div>
-                    <div class="stat-vision">
-                        <div class="stat-number" data-target="3000">1K+</div>
-                        <span>Students Trained (Year 1)</span>
-                    </div>
-                    <div class="stat-vision">
-                        <div class="stat-number" data-target="50">10+</div>
-                        <span>Live Products</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- GATEWAY SECTION (Refined CTA) -->
-    <section class="gateway">
-        <div class="container">
-            <div class="gateway-card" data-aos="zoom-in">
-                <div class="gateway-icon">
-                    <i class="fas fa-university"></i>
-                </div>
-                <h2>Start Your Journey with <span class="gradient-text">ETI</span></h2>
-                <p>
-                    Whether you're starting from scratch or advancing your skills,
-                    Elora Tech Institute provides structured, real-world tech education
-                    with globally recognized certifications.
-                </p>
-                <div class="gateway-buttons">
-                    <a href="#" class="btn btn-lg btn-primary">
-                        <i class="fas fa-door-open"></i> Enter Elora Tech Institute
-                    </a>
-                    <a href="#contact" class="btn btn-lg btn-secondary">
-                        <i class="fas fa-comments"></i> Inquire About Courses
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <div class="section-header" data-aos="fade-up">
-                <span class="section-badge">Get In Touch</span>
-                <h2>Request a <span class="gradient-text">System Build</span></h2>
-                <p>Book a strategy call or request a project quote</p>
-            </div>
-
-            <div class="contact-wrapper">
-                <div class="contact-info" data-aos="fade-right">
-                    <h3>Let's Talk <span class="gradient-text">Engineering</span></h3>
-                    <p class="contact-intro">We respond within 2 hours during business hours.</p>
-
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-envelope"></i>
-                        </div>
-                        <div class="contact-details">
-                            <h4>Email Us</h4>
-                            <p>eloratechinstitute@gmail.com</p>
-                            <a href="mailto:eloratechinstitute@gmail.com" class="contact-link">
-                                Send Email <i class="fas fa-arrow-right"></i>
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-phone-alt"></i>
-                        </div>
-                        <div class="contact-details">
-                            <h4>Call Us</h4>
-                            <p>+234 810 576 9233</p>
-                            <a href="tel:+2348105769233" class="contact-link">
-                                Call Now <i class="fas fa-arrow-right"></i>
-                            </a>
-                        </div>
-                    </div>
-
-                    
-
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-clock"></i>
-                        </div>
-                        <div class="contact-details">
-                            <h4>Business Hours</h4>
-                            <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
-                            <p>Saturday: 10:00 AM - 4:00 PM</p>
-                        </div>
-                    </div>
-
-                    <!-- Trust Badges -->
-                    <div class="contact-trust">
-                        <div class="trust-badge">
-                            <i class="fas fa-shield-alt"></i>
-                            <span>CAC Registered</span>
-                        </div>
-                        <div class="trust-badge">
-                            <i class="fas fa-bolt"></i>
-                            <span>24/7 Support</span>
-                        </div>
-                        <div class="trust-badge">
-                            <i class="fas fa-lock"></i>
-                            <span>NDA Available</span>
-                        </div>
-                    </div>
-                </div>
-
-                <form class="contact-form" data-aos="fade-left" data-aos-delay="200">
-                    <div class="form-header">
-                        <h4>Start Your Project</h4>
-                        <p>Fill out the form and we'll be in touch within 2 hours.</p>
-                    </div>
-
-                    <div class="form-group">
-                        <div class="input-wrapper">
-                            <i class="fas fa-user"></i>
-                            <input type="text" placeholder="Full Name" required>
-                        </div>
-                        <div class="input-wrapper">
-                            <i class="fas fa-envelope"></i>
-                            <input type="email" placeholder="Email Address" required>
-                        </div>
-                    </div>
-
-                    <div class="form-group">
-                        <div class="input-wrapper">
-                            <i class="fas fa-phone"></i>
-                            <input type="tel" placeholder="Phone Number">
-                        </div>
-                        <div class="input-wrapper">
-                            <i class="fas fa-tag"></i>
-                            <select required>
-                                <option value="" disabled selected>Select Service</option>
-                                <option>IT Consulting</option>
-                                <option>Software Development</option>
-                                <option>Education Platform</option>
-                                <option>Cloud Infrastructure</option>
-                                <option>AI & Automation</option>
-                                <option>Other</option>
-                            </select>
-                        </div>
-                    </div>
-
-                    <div class="form-group">
-                        <div class="input-wrapper full-width">
-                            <i class="fas fa-building"></i>
-                            <input type="text" placeholder="Company Name (Optional)">
-                        </div>
-                    </div>
-
-                    <div class="form-group">
-                        <div class="input-wrapper full-width">
-                            <i class="fas fa-comment"></i>
-                            <textarea placeholder="Tell us about your project, timeline, and budget..." rows="4"
-                                required></textarea>
-                        </div>
-                    </div>
-
-                    <div class="form-group budget-group">
-                        <label>Estimated Budget</label>
-                        <div class="budget-options">
-                            <label class="budget-option">
-                                <input type="radio" name="budget" value="< ₦1M">
-                                <span>
-                                    < ₦1M</span>
-                            </label>
-                            <label class="budget-option">
-                                <input type="radio" name="budget" value="₦1M - ₦5M">
-                                <span>₦1M - ₦5M</span>
-                            </label>
-                            <label class="budget-option">
-                                <input type="radio" name="budget" value="₦5M - ₦10M">
-                                <span>₦5M - ₦10M</span>
-                            </label>
-                            <label class="budget-option">
-                                <input type="radio" name="budget" value="> ₦10M">
-                                <span>> ₦10M</span>
-                            </label>
-                        </div>
-                    </div>
-
-                    <button type="submit" class="btn btn-lg btn-primary submit-btn">
-                        <span class="btn-text">
-                            <i class="fas fa-paper-plane"></i> Start My Project
-                        </span>
-                        <span class="btn-loading">
-                            <i class="fas fa-spinner fa-spin"></i> Processing...
-                        </span>
-                    </button>
-
-                    <p class="form-disclaimer">
-                        By submitting, you agree to our <a href="#">Privacy Policy</a>. We'll never share your
-                        information.
-                    </p>
-                </form>
-            </div>
-        </div>
-
-        <!-- Background Elements -->
-        <div class="contact-bg-pattern"></div>
-        <div class="contact-glow contact-glow-1"></div>
-        <div class="contact-glow contact-glow-2"></div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="footer-top">
-            <div class="container">
-                <div class="footer-cta">
-                    <h3>Ready to build something <span class="gradient-text">extraordinary</span>?</h3>
-                    <p>Let's discuss your project and create scalable systems together.</p>
-                    <a href="#contact" class="btn btn-primary">
-                        <i class="fas fa-rocket"></i> Start Building
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <div class="footer-main">
-            <div class="container">
-                <div class="footer-grid">
-                    <!-- Brand Column -->
-                    <div class="footer-col footer-brand-col">
-                        <div class="footer-logo">
-                            <div class="logo-icon">
-                                <i class="fas fa-rocket"></i>
-                            </div>
-                            <div class="logo-text">
-                                <h3>ELORA TECH LTD</h3>
-                                <span>RC: 9487007</span>
-                            </div>
-                        </div>
-                        <p class="footer-description">
-                            Engineering production-grade digital systems and education platforms for Africa's next
-                            generation.
-                        </p>
-                        <div class="footer-social">
-                            <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn">
-                                <i class="fab fa-linkedin-in"></i>
-                            </a>
-                            <a href="#" target="_blank" rel="noopener" aria-label="Instagram">
-                                <i class="fab fa-instagram"></i>
-                            </a>
-                            <a href="#" target="_blank" rel="noopener" aria-label="Twitter">
-                                <i class="fab fa-x-twitter"></i>
-                            </a>
-                            <a href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
-                                <i class="fab fa-whatsapp"></i>
-                            </a>
-                            <a href="#" target="_blank" rel="noopener" aria-label="GitHub">
-                                <i class="fab fa-github"></i>
-                            </a>
-                            
-                        </div>
-                    </div>
-
-                    <!-- Quick Links Column -->
-                    <div class="footer-col">
-                        <h4>Quick Links</h4>
-                        <ul>
-                            <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
-                            <li><a href="#about"><i class="fas fa-chevron-right"></i> About Us</a></li>
-                            <li><a href="#services"><i class="fas fa-chevron-right"></i> Services</a></li>
-                            <li><a href="#ecosystem"><i class="fas fa-chevron-right"></i> Ecosystem</a></li>
-                            <li><a href="#systems-portfolio"><i class="fas fa-chevron-right"></i> Portfolio</a></li>
-                        </ul>
-                    </div>
-
-                    <!-- Services Column -->
-                    <div class="footer-col">
-                        <h4>Our Services</h4>
-                        <ul>
-                            <li><a href="#services"><i class="fas fa-chevron-right"></i> IT Consulting</a></li>
-                            <li><a href="#services"><i class="fas fa-chevron-right"></i> Software Development</a></li>
-                            <li><a href="#services"><i class="fas fa-chevron-right"></i> Cloud Infrastructure</a></li>
-                            <li><a href="#services"><i class="fas fa-chevron-right"></i> AI & Automation</a></li>
-                            <li><a href="#services"><i class="fas fa-chevron-right"></i> Education Platforms</a></li>
-                        </ul>
-                    </div>
-
-                    <!-- Contact Column -->
-                    <div class="footer-col">
-                        <h4>Contact Info</h4>
-                        <ul class="footer-contact">
-                           
-                            <li>
-                                <i class="fas fa-phone"></i>
-                                <a href="tel:+2348105769233">+234 810 576 9233</a>
-                            </li>
-                            <li>
-                                <i class="fas fa-envelope"></i>
-                                <a href="mailto:eloratechinstitute@gmail.com">eloratechinstitute@gmail.com</a>
-                            </li>
-                           
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="footer-bottom">
-            <div class="container">
-                <div class="footer-bottom-content">
-                    <p class="copyright">
-                        &copy; 2026 ELORA TECH LTD. All rights reserved. | RC 9487007
-                    </p>
-                    <div class="footer-legal-links">
-                        <a href="#">Privacy Policy</a>
-                        <span class="separator">|</span>
-                        <a href="#">Terms of Service</a>
-                        <span class="separator">|</span>
-                        <a href="#">Cookie Policy</a>
-                        <span class="separator">|</span>
-                        <a href="#">Company Profile (PDF)</a>
-                    </div>
-                    <p class="footer-credit">
-                        Engineered in <i class="fas fa-heart"></i> Asaba, Nigeria
-                    </p>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-
-
-    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
-    <script src="script.js"></script>
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-brand"><img src="assets/brand/elora-tech-ltd-logo-reversed.webp" alt="Elora Tech Ltd — Beyond Technology. Beyond Boundaries." width="240" height="120"><p>Technology. Innovation. Possibility.</p><p>We build digital solutions, develop technological capabilities and create opportunities that move people, businesses and communities forward.</p></div>
+      <div><h2>Explore</h2><a href="#home">Home</a><a href="#company">About us</a><a href="#work">What we do</a><a href="#ecosystem">Our ecosystem</a><a href="#our-work">Our work</a><a href="#contact">Contact</a></div>
+      <div><h2>Our ecosystem</h2><a href="https://www.eloratechinstitute.com/">Elora Tech Institute</a><a href="#work">Technology &amp; Digital Solutions</a><a href="#contact">Strategic Partnerships</a></div>
+      <div><h2>Connect</h2><a href="mailto:eloratechinstitute@gmail.com">eloratechinstitute@gmail.com</a><a href="tel:+2348105769233">+234 810 576 9233</a><p>Asaba, Delta State, Nigeria</p><p>Monday–Saturday, 9:00 AM–6:00 PM WAT</p></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Elora Tech Ltd. All rights reserved.</span><span>CAC RC 9487007</span><span>Engineered with purpose in Nigeria.</span></div>
+  </footer>
 </body>
-
 </html>
